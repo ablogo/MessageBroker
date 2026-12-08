@@ -1,0 +1,5 @@
+# Test generator
+-----------------
+The goal of this project is learn and explore Large language models LLMs.
+
+This project use Gemma4 with Ollama to generate unit test for Python.
