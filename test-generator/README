@@ -1,3 +1,5 @@
 # Test generator
 -----------------
-Using Google AI studio (https://aistudio.google.com/), to generate the API key. The free tier is not sufficient for this project as the rate limits (Peak requests per minute (RPM), Peak input tokens per minute (TPM), Peak requests per day (RPD)), are reached in just a few seconds.
+The goal of this project is learn and explore Large language models LLMs.
+
+This project use Gemma4 with Ollama to generate unit test for Python.
